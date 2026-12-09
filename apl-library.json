@@ -1,20 +1,20 @@
 {
-  "name": "sqlalchemy_pytds",
-  "package": "sqlalchemy_pytds",
-  "version": "1.0.0",
-  "title": "مكتبة sqlalchemy_pytds — مكتبة sqlalchemy_pytds للغة APL للغة APL",
-  "description": "مكتبة sqlalchemy_pytds للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_pytds.",
-  "entry": "sqlalchemy_pytds_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqlalchemy_pytds"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqlalchemy_pytds"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_pytds"
+ "name": "sqlalchemy_pytds",
+ "package": "sqlalchemy_pytds",
+ "version": "1.0.0",
+ "title": "مكتبة sqlalchemy_pytds للغة APL",
+ "description": "مكتبة sqlalchemy_pytds للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_pytds.",
+ "entry": "sqlalchemy_pytds_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqlalchemy_pytds"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqlalchemy_pytds"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_pytds"
 }
