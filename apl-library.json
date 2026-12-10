@@ -3,7 +3,7 @@
  "package": "sqlalchemy_pytds",
  "version": "1.0.0",
  "title": "مكتبة sqlalchemy_pytds للغة APL",
- "description": "مكتبة sqlalchemy_pytds للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_pytds.",
+ "description": "الاتصال بخوادم SQL Server عبر TDS بأسماء عربية: اللهجة والموصل.",
  "entry": "sqlalchemy_pytds_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
