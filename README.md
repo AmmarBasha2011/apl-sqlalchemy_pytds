@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة sqlalchemy_pytds للغة APL
 
 مكتبة sqlalchemy_pytds للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_pytds`.
